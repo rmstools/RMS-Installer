@@ -1,0 +1,130 @@
+RMS Installer Freeware License
+Version 1.0 — 29 November 2026
+Copyright (c) 2026 RMS Tools. All rights reserved except as expressly granted below.
+
+ENGLISH
+
+1. Scope
+This license applies to the original RMS Tools code, interface, artwork and
+documentation distributed as RMS Installer (the Software). It does not apply
+to third-party components or to programs, libraries and models downloaded or
+installed by the Software. Those materials remain under their own licenses.
+
+2. Free use
+RMS Tools grants you a non-exclusive, worldwide, royalty-free license to
+download, install and use the Software on your computers for personal and
+commercial purposes. You may make backup copies. No subscription or payment
+to RMS Tools is required for these permissions for this release.
+
+3. Sharing the original application
+You may redistribute the original, unmodified RMS Installer executable free
+of charge, provided you include this license and the accompanying third-party
+notices, preserve copyright and attribution notices, and do not imply that
+your distribution is endorsed by RMS Tools.
+
+You may not sell or charge specifically for copies of the Software without
+prior written permission from RMS Tools. This does not prohibit charging for
+your own work or services performed using software installed by RMS Installer.
+
+4. Reserved rights
+The Software is proprietary, not open-source software. This license does not
+grant a right to modify RMS Tools' code, distribute modified versions, reuse
+that code in another product, sublicense it, or rebrand the application without
+prior written permission. No ownership or trademark rights are transferred.
+The development repository and source distribution are not provided under
+this license. Other rights not expressly granted remain reserved.
+
+These restrictions do not limit rights granted by a third-party license or
+rights that applicable law does not allow an agreement to restrict.
+
+5. Third-party materials and generated work
+Electron, 7-Zip, fonts and other third-party components retain their own
+licenses. See THIRD_PARTY_NOTICES.md and the notices included in the application.
+If a term here conflicts with a component's license, that component's license
+controls for that component.
+
+ComfyUI, Multinode, Python libraries, models and LoRAs are separate materials.
+Permission to use RMS Installer does not replace their license terms. RMS Tools
+claims no rights in your workflows, images or other output through this license.
+
+6. No warranty; limitation of liability
+To the extent permitted by applicable law, the Software is provided "as is"
+and "as available", without warranties of any kind, including merchantability,
+fitness for a particular purpose or non-infringement. RMS Tools does not promise
+uninterrupted or error-free operation, future updates or continued availability
+of third-party downloads. You are responsible for appropriate backups.
+
+To the extent permitted by applicable law, RMS Tools and the Software's
+contributors are not liable for damages arising from its use or inability to
+use it. Nothing in this license excludes liability or statutory rights that
+cannot lawfully be excluded or limited.
+
+7. Contact
+For permissions outside this license: rms.toolkit@gmail.com
+Official distribution: https://github.com/rmstools/RMS-Installer
+
+РУССКИЙ
+
+1. Область действия
+Лицензия распространяется на собственный код, интерфейс, оформление и
+документацию RMS Tools, поставляемые как RMS Installer («Программа»). Она не
+распространяется на сторонние компоненты, а также программы, библиотеки и
+модели, которые Программа скачивает или устанавливает. Для них действуют
+собственные лицензии.
+
+2. Бесплатное использование
+RMS Tools предоставляет неисключительное разрешение без территориальных
+ограничений бесплатно скачивать, устанавливать и использовать Программу на
+своих компьютерах в личных и коммерческих целях, а также создавать резервные
+копии. Для этих разрешений в отношении данного выпуска не требуется подписка
+или оплата RMS Tools.
+
+3. Передача оригинального приложения
+Разрешается бесплатно распространять оригинальный неизменённый EXE
+RMS Installer вместе с этой лицензией и уведомлениями о сторонних компонентах.
+Необходимо сохранять сведения об авторстве и правах и не создавать впечатление,
+что RMS Tools одобряет ваше распространение.
+
+Продажа самой Программы или взимание платы именно за её копии требует
+предварительного письменного разрешения RMS Tools. Это не запрещает получать
+оплату за собственную работу или услуги с использованием программ,
+установленных через RMS Installer.
+
+4. Сохраняемые права
+Программа является проприетарной и не предоставляется как открытое ПО.
+Эта лицензия не разрешает изменять собственный код RMS Tools, распространять
+модифицированные версии, использовать этот код в другом продукте,
+сублицензировать его или менять бренд приложения без предварительного
+письменного разрешения. Права собственности и права на товарные знаки не
+передаются. Рабочий репозиторий и комплект исходников по этой лицензии не
+предоставляются. Остальные явно не предоставленные права сохраняются.
+
+Эти ограничения не отменяют прав по лицензиям сторонних компонентов и прав,
+которые применимое законодательство не позволяет ограничить договором.
+
+5. Сторонние материалы и результаты работы
+Electron, 7-Zip, шрифты и другие сторонние компоненты сохраняют свои лицензии.
+См. THIRD_PARTY_NOTICES.md и уведомления в составе приложения. При расхождении
+условий к стороннему компоненту применяется его собственная лицензия.
+
+ComfyUI, Multinode, Python-библиотеки, модели и LoRA — отдельные материалы.
+Разрешение использовать RMS Installer не заменяет их условия. Эта лицензия
+не предоставляет RMS Tools прав на ваши workflow, изображения или другие
+результаты работы.
+
+6. Отсутствие гарантий и ограничение ответственности
+В пределах, допускаемых применимым законодательством, Программа предоставляется
+«как есть» и по мере доступности, без каких-либо гарантий, включая коммерческую
+пригодность, пригодность для определённой цели и ненарушение прав третьих лиц.
+RMS Tools не обещает бесперебойную или безошибочную работу, будущие обновления
+либо постоянную доступность сторонних загрузок. Пользователь отвечает за
+необходимое резервное копирование.
+
+В пределах, допускаемых применимым законодательством, RMS Tools и участники
+разработки не отвечают за ущерб, связанный с использованием Программы или
+невозможностью её использовать. Лицензия не исключает ответственность и
+законные права, которые нельзя исключить или ограничить.
+
+7. Связь
+Для получения дополнительных разрешений: rms.toolkit@gmail.com
+Официальная страница: https://github.com/rmstools/RMS-Installer
