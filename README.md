@@ -18,7 +18,7 @@ Choose a folder and let the installer download ComfyUI and Multinode, install th
 
 ## Installation
 
-1. Download **RMS-Installer-0.1.29-Windows.exe** from [Releases](https://github.com/rmstools/RMS-Installer/releases/latest).
+1. Download the **.exe** file from the [latest release](https://github.com/rmstools/RMS-Installer/releases/latest).
 2. Close ComfyUI if you are updating an existing installation. Run the EXE and choose the destination folder.
 3. Review the proposed actions and click **Install**. If a driver update is required, follow the NVIDIA instructions shown in the app.
 4. Wait for completion, close the installer and start ComfyUI using the desktop shortcut it created.
@@ -79,7 +79,7 @@ Free to use for personal and commercial purposes under the [RMS Installer Freewa
 
 ## Установка
 
-1. Скачай **RMS-Installer-0.1.29-Windows.exe** со страницы [Releases](https://github.com/rmstools/RMS-Installer/releases/latest).
+1. Скачай файл **.exe** со страницы [последнего выпуска](https://github.com/rmstools/RMS-Installer/releases/latest).
 2. Закрой ComfyUI, если обновляешь существующую установку. Запусти EXE и выбери папку.
 3. Проверь предложенные действия и нажми **Установить**. Если потребуется обновить драйвер, следуй инструкции NVIDIA в приложении.
 4. Дождись завершения, закрой инсталлер и запусти ComfyUI через созданный ярлык на рабочем столе.

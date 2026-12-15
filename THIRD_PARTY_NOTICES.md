@@ -1,11 +1,11 @@
 # Third-party notices / Сторонние компоненты
 
 RMS Installer's own freeware license does not replace the licenses below. This
-list describes the Windows 0.1.29 distribution. Complete bundled notices remain
+list describes the Windows 0.1.32 distribution. Complete bundled notices remain
 with their respective components, including Chromium's component license list.
 
 Лицензия RMS Installer не заменяет перечисленные ниже условия. Список относится
-к сборке 0.1.29 для Windows. Полные уведомления входят в соответствующие
+к сборке 0.1.32 для Windows. Полные уведомления входят в соответствующие
 компоненты, включая список лицензий библиотек Chromium.
 
 | Component / Компонент | License and notices / Лицензия и уведомления |
